@@ -20,7 +20,6 @@
       "ge": "bir önceki kelimenin sonuna atla",
       "gE": "bir önceki kelimenin sonuna atla (kelime noktalama işareti içerebilir)",
       "H": "ekranın en üstüne kaydır",
-      "o": "diğer işaretlenmiş alanın sonuna gider",
       "M": "ekranın ortasına kaydır",
       "L": "ekranın en altına kaydır",
       "zero": "satır başına atla",
@@ -49,7 +48,8 @@
       "CtrlPlusf": "tam ekran ileri kaydır",
       "CtrlPlusu": "yarım ekran geri kaydır",
       "CtrlPlusd": "yarım ekran ileri kaydır",
-      "percent": "eşleşen karakterlere kaydır (varsayılan çiftler: '()', '{}', '[]' - daha fazla bilgi için <code>:h matchpairs</code> komutunu kullan)"
+      "percent": "eşleşen karakterlere kaydır (varsayılan çiftler: '()', '{}', '[]' - daha fazla bilgi için <code>:h matchpairs</code> komutunu kullan)",
+      "o": "diğer işaretlenmiş alanın sonuna gider"
     },
     "tip": "İmleç hareketleri komutlarından önce verilen sayı kadar komut çalıştırılır. Örneğin, <kbd>4j</kbd> 4 satır aşağıya gider."
   },
